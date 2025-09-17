@@ -1,0 +1,12 @@
+# requirements-simple.txt
+crewai
+crewai-tools
+spotipy
+openai
+python-dotenv
+pandas
+scikit-learn
+numpy
+requests
+colorama
+rich
